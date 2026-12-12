@@ -1,5 +1,5 @@
 pipeline {
-    agent { label "agent any" }
+    agent any
     environment {
               APP_NAME = "register-app-pipeline"
     }
